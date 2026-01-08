@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Database credentials (if added later)
+config_local.py
+
+# OS files
+.DS_Store
